@@ -1,0 +1,15 @@
+{% extends 'base.html' %}
+
+{% block content %}
+<h1>Ficha de Botox</h1>
+
+<form method="post">
+    {% csrf_token %}
+
+    {{ form.as_p }}
+
+    <button type="submit">Enviar</button>
+</form>
+{% endblock %}
+
+<h1>Formulário enviado com sucesso!</h1>
